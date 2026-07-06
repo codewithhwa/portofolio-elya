@@ -193,7 +193,7 @@ body::after {
 
     border-radius: 50%;
 
-background:#816CB7;
+    background: #816CB7;
     filter: blur(200px);
 
     opacity: .04;
@@ -445,6 +445,7 @@ HERO
 
     margin-bottom: 22px;
 
+    text-align: left;
 }
 
 .hero p {

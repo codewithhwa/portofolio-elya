@@ -3,7 +3,7 @@
 ========================================== */
 
 const texts = [
-    "Information Technology Student",
+    "Information Technology Education",
     "Backend Developer",
     "Database Enthusiast",
     "Web Developer"
@@ -36,9 +36,6 @@ function changeText() {
 }
 
 typing.textContent = texts[0];
-
-typing.style.transition = ".4s";
-
 setInterval(changeText,3000);
 
 
