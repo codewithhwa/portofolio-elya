@@ -1306,11 +1306,10 @@ RESPONSIVE
     }
 
     .floating-card {
-
-        right: 0;
-
-        bottom: -20px;
-
+        position: static;
+        margin-top: 20px;
+        width: fit-content;
+        align-self: center;
     }
 
     #navbar {
@@ -1326,17 +1325,13 @@ RESPONSIVE
 @media(max-width:768px) {
 
     #navbar {
-
-        border-radius: 20px;
-
+        width: 95%;
+        padding: 12px 18px;
     }
 
     #navbar ul {
-
-        gap: 18px;
-
-        font-size: 14px;
-
+        gap: 10px;
+        font-size: 12px;
     }
 
     .hero h1 {
