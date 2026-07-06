@@ -377,16 +377,19 @@
 
         <form action="https://formsubmit.co/elyahanunah123@gmail.com" method="POST">
 
-            <input type="text" placeholder="Your Name" required>
+            <input type="text" name="name" placeholder="Your Name" required>
 
-            <input type="email" placeholder="Your Email" required>
+            <input type="email" name="email" placeholder="Your Email" required>
 
-            <textarea rows="6" placeholder="Your Message" required></textarea>
+            <textarea name="message" rows="6" placeholder="Your Message" required></textarea>
+
+            <!-- Optional -->
+            <input type="hidden" name="_subject" value="New Portfolio Message">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_template" value="table">
 
             <button type="submit">
-
                 Send Message
-
             </button>
 
         </form>
