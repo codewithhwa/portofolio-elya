@@ -1346,7 +1346,9 @@ RESPONSIVE
     }
 
     .hero h2 {
-
+        text-align: center;
+        width: 100%;
+        height: auto;
         font-size: 24px;
 
     }
